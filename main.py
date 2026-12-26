@@ -13,9 +13,9 @@ import sys
 # else must brew again. Specific detail (two drops, the pot) and a
 # quick laugh, kept family-friendly and well under 180 characters.
 NOTE = (
-    "Per my last sip: thank you for leaving exactly two drops "
-    "in the pot — a thoughtful museum exhibit of coffee that "
-    "once was. We'll brew a fresh pot, again."
+    "Per my last sip: thanks for leaving exactly two drops in "
+    "the pot — a generous museum exhibit of coffee that once "
+    "was. The rest of us will brew a fresh pot. Again."
 )
 
 
